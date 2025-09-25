@@ -6,14 +6,15 @@ import pandas as pd
 import base64
 from io import BytesIO
 
-CSV_PATH = "data\decription.csv"
+CSV_PATH = "data/decription.csv"  # use forward slashes
+ # forward slashes
 
 # Load CSV data
 def load_breed_data():
     return pd.read_csv(CSV_PATH)
 
 # Load model
-def load_model(model_path=r"model\bovine_resnet50.pth"):
+def load_model(model_path="model/bovine_resnet50.pth"):
     model = models.resnet50(weights=None)  # replace with your architecture
     model.fc = torch.nn.Linear(model.fc.in_features, 41)
     model.load_state_dict(torch.load(model_path, map_location='cpu'))
