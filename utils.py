@@ -6,7 +6,8 @@ import pandas as pd
 import base64
 from io import BytesIO
 
-CSV_PATH = "data/decription.csv"  # use forward slashes
+CSV_PATH = "data/decription.csv"
+ # use forward slashes
  # forward slashes
 
 # Load CSV data
